@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Knopka",
+  "version": "0.2.14",
+  "description": "Получает код из университетской почты и подтверждает вход в ЕЛК.",
+  "browser_specific_settings": {
+    "safari": { "strict_min_version": "16.4" }
+  },
+  "permissions": ["storage", "alarms"],
+  "host_permissions": [
+    "https://auth.fa.ru/*",
+    "https://biz.mail.ru/*",
+    "https://e.mail.ru/*"
+  ],
+  "background": { "scripts": ["settings.js", "background.js"], "persistent": false },
+  "action": { "default_title": "Knopka", "default_popup": "popup.html" },
+  "content_scripts": [
+    {
+      "matches": ["https://auth.fa.ru/*"],
+      "js": ["auth.js"],
+      "css": ["auth.css"]
+    },
+    {
+      "matches": ["https://biz.mail.ru/login/edu.fa.ru*", "https://biz.mail.ru/inbox*", "https://biz.mail.ru/message/*", "https://e.mail.ru/inbox*", "https://e.mail.ru/message/*"],
+      "js": ["settings.js", "mail.js"]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Knopka</title>
+    <link rel="stylesheet" href="popup.css">
+    <script defer src="settings.js"></script>
+    <script defer src="popup.js"></script>
+  </head>
+  <body>
+    <h1>Knopka</h1>
+    <p>Параметры письма ЕЛК уже заполнены. Если они изменились, обновите их здесь.</p>
+    <form>
+      <label>Адрес отправителя
+        <input name="sender" type="email" autocomplete="off" required>
+      </label>
+      <label>Тема письма
+        <input name="subject" autocomplete="off" maxlength="250" required>
+      </label>
+      <label>Количество цифр в коде
+        <input name="digits" type="number" min="4" max="10" step="1" required>
+      </label>
+      <button type="submit">Сохранить</button>
+      <output role="status" aria-live="polite"></output>
+    </form>
+  </body>
+</html>

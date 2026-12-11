@@ -1,0 +1,19 @@
+#knopka-status {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  box-sizing: border-box;
+  max-width: min(360px, calc(100vw - 32px));
+  padding: 10px 14px;
+  border: 1px solid GrayText;
+  border-radius: 8px;
+  color-scheme: light dark;
+  color: CanvasText;
+  background: Canvas;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+
+#knopka-status:empty {
+  display: none;
+}

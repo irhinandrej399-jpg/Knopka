@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 18px;
+  width: 320px;
+}
+
+h1 {
+  font-size: 19px;
+  margin: 0;
+}
+
+p {
+  margin: 8px 0 16px;
+}
+
+form, label {
+  display: grid;
+  gap: 5px;
+}
+
+form {
+  gap: 12px;
+}
+
+input, button {
+  box-sizing: border-box;
+  border: 1px solid GrayText;
+  border-radius: 6px;
+  font: inherit;
+  padding: 6px 9px;
+  width: 100%;
+}
+
+button {
+  justify-self: start;
+  width: auto;
+}
+
+output:empty {
+  display: none;
+}
